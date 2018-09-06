@@ -1,1 +1,2 @@
-高斯函数：http://www.cnblogs.com/herenzhiming/articles/5276106.html 
+高斯函数：http://www.cnblogs.com/herenzhiming/articles/5276106.html
+tracking: https://github.com/davheld/GOTURN
