@@ -2,3 +2,4 @@ clip()
 <br> 拼接数组： concatenate https://blog.csdn.net/zyl1042635242/article/details/43162031
 <br> 取最大值的行或列 argmax  https://blog.csdn.net/u013713117/article/details/53965572
 <br> 条件输出np.where https://www.cnblogs.com/massquantity/p/8908859.html
+<br> 随机旋转 np.random.choice https://blog.csdn.net/funny_QZQ/article/details/78065954
