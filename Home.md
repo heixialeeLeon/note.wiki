@@ -2,4 +2,4 @@
 <br>tracking: https://github.com/davheld/GOTURN
 
 <br> upsampling https://blog.csdn.net/u014451076/article/details/79156967
-<cross entropy> https://zhuanlan.zhihu.com/p/35709485
+<br> cross entropy: https://zhuanlan.zhihu.com/p/35709485
