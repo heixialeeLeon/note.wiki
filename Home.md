@@ -3,5 +3,6 @@
 <br> PR曲线，ROC，AUC https://blog.csdn.net/u011995719/article/details/77481896
 
 <br> upsampling https://blog.csdn.net/u014451076/article/details/79156967
+<br> 理解Transposed Convolution https://towardsdatascience.com/up-sampling-with-transposed-convolution-9ae4f2df52d0
 <br> cross entropy: https://zhuanlan.zhihu.com/p/35709485
 <br> focal loss http://skyhigh233.com/blog/2018/04/04/focalloss/
