@@ -1,0 +1,2 @@
+1. 选择使用哪个GPU
+CUDA_VISIBLE_DEVICES=2,3 python xxx.py
