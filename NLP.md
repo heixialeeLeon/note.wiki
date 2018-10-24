@@ -1,3 +1,4 @@
 one-hot encoder
 <br>Word2vec
 <br>秒懂词向量Word2vec的本质:https://zhuanlan.zhihu.com/p/26306795
+<br>词嵌入来龙去脉 https://blog.csdn.net/scotfield_msn/article/details/69075227
