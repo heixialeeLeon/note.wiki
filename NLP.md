@@ -6,3 +6,4 @@ one-hot encoder
 <br>BLEU https://blog.csdn.net/AMDS123/article/details/72389622
 
 <br>有用工具：nltk, jieba
+<br>命名实体: lstm+crf
