@@ -12,3 +12,4 @@
 <br> focal loss http://skyhigh233.com/blog/2018/04/04/focalloss/
 
 <br>场景分割介绍 https://medium.com/nanonets/how-to-do-image-segmentation-using-deep-learning-c673cc5862ef
+<br>场景分割论文： https://meetshah1995.github.io/semantic-segmentation/deep-learning/pytorch/visdom/2017/06/01/semantic-segmentation-over-the-years.html
