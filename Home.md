@@ -9,3 +9,5 @@
 <br> 理解Transposed Convolution https://towardsdatascience.com/up-sampling-with-transposed-convolution-9ae4f2df52d0
 <br> cross entropy: https://zhuanlan.zhihu.com/p/35709485
 <br> focal loss http://skyhigh233.com/blog/2018/04/04/focalloss/
+
+<br>场景分割介绍 https://medium.com/nanonets/how-to-do-image-segmentation-using-deep-learning-c673cc5862ef
