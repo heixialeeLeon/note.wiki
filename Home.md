@@ -15,3 +15,4 @@
 <br>场景分割论文： https://meetshah1995.github.io/semantic-segmentation/deep-learning/pytorch/visdom/2017/06/01/semantic-segmentation-over-the-years.html
 
 <br>鞍点和局部最优点 https://blog.csdn.net/wydbyxr/article/details/84025446
+<br>为什么正则化能防止过拟合 https://www.jianshu.com/p/69b7dbf1c241
