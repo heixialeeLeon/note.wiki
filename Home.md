@@ -16,3 +16,4 @@
 
 <br>鞍点和局部最优点 https://blog.csdn.net/wydbyxr/article/details/84025446
 <br>为什么正则化能防止过拟合 https://www.jianshu.com/p/69b7dbf1c241
+<br>featureMap可视化 https://zhuanlan.zhihu.com/p/24833574
